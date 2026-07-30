@@ -1,0 +1,68 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "9router/nvidia/deepseek-ai/deepseek-v4-flash",
+  "small_model": "9router/nvidia/deepseek-ai/deepseek-v4-flash",
+  "snapshot": false,
+  "share": "disabled",
+  "autoupdate": false,
+  "logLevel": "ERROR",
+  "default_agent": "plan",
+  "subagent_depth": 0,
+  "instructions": [".opencode/instructions.md"],
+  "tool_output": {
+    "max_lines": 30,
+    "max_bytes": 1024
+  },
+  "compaction": {
+    "auto": true,
+    "prune": true,
+    "tail_turns": 2,
+    "reserved": 512
+  },
+  "permission": {
+    "read": "allow",
+    "edit": "allow",
+    "glob": "allow",
+    "grep": "allow",
+    "list": "allow",
+    "bash": "ask",
+    "task": "deny",
+    "external_directory": "allow",
+    "todowrite": "allow",
+    "question": "allow",
+    "webfetch": "allow",
+    "websearch": "allow",
+    "lsp": "deny",
+    "doom_loop": "deny",
+    "skill": "deny"
+  },
+  "formatter": false,
+  "lsp": false,
+  "attachment": {
+    "image": {
+      "max_width": 800,
+      "max_height": 800,
+      "max_base64_bytes": 1048576
+    }
+  },
+  "agent": {
+    "build": {
+      "steps": 15,
+      "temperature": 0.1,
+      "top_p": 0.9
+    },
+    "plan": {
+      "steps": 10,
+      "temperature": 0.1,
+      "top_p": 0.9
+    },
+    "explore": {
+      "steps": 5,
+      "temperature": 0.1,
+      "top_p": 0.9
+    }
+  },
+  "experimental": {
+    "primary_tools": ["read", "edit", "glob", "grep", "bash"]
+  }
+}
