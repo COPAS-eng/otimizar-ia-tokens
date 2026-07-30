@@ -129,65 +129,106 @@ Regras:
 - **GLM 5.2** — Alternativa
 - **Nemotron-3-Ultra** — Mais caro
 
-## Links e Repositórios Relacionados
+## 30+ Links de Ferramentas para Economia de Tokens
 
-### OpenCode
-- [OpenCode Oficial](https://github.com/anomalyco/opencode) — Repositório principal
-- [Documentação OpenCode](https://opencode.ai/docs) — Docs oficiais
-- [Config Schema](https://opencode.ai/config.json) — Schema de configuração
-- [OpenCode Discord](https://opencode.ai/discord) — Comunidade
-- [OpenCode Plugins](https://opencode.ai/docs/plugins/) — SDK de plugins
+### ???? Agentes de Código (Code Agents)
 
-### MCP — Servidores (13)
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 1 | **OpenCode** | [https://opencode.ai](https://opencode.ai) | Agente IA para terminal com suporte a skills, MCP, plugins |
+| 2 | OpenCode Docs | [https://opencode.ai/docs](https://opencode.ai/docs) | Documentação oficial completa |
+| 3 | OpenCode Config | [https://opencode.ai/config.json](https://opencode.ai/config.json) | Schema de validação JSON |
+| 4 | OpenCode GitHub | [https://github.com/anomalyco/opencode](https://github.com/anomalyco/opencode) | Código fonte e issues |
+| 5 | OpenCode Discord | [https://opencode.ai/discord](https://opencode.ai/discord) | Comunidade de suporte |
+| 6 | **Claude Code** | [https://github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) | Agente oficial Anthropic para terminal |
+| 7 | Claude Code Docs | [https://docs.anthropic.com/en/docs/claude-code](https://docs.anthropic.com/en/docs/claude-code) | Documentação oficial |
+| 8 | Claude Code LLMs | [https://code.claude.com/docs/llms.txt](https://code.claude.com/docs/llms.txt) | Índice completo da documentação |
+| 9 | **OpenCodex** | [https://github.com/Open-Codex](https://github.com/Open-Codex) | Organização OpenCodex no GitHub |
+| 10 | **OpenClaw** | [https://github.com/saltyorg/OpenClaw](https://github.com/saltyorg/OpenClaw) | Framework de agentes open-source |
 
-**SDKs Oficiais (para criar seus próprios MCPs):**
-- [TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)
-- [Python SDK](https://github.com/modelcontextprotocol/python-sdk)
-- [Go SDK](https://github.com/modelcontextprotocol/go-sdk)
-- [Rust SDK](https://github.com/modelcontextprotocol/rust-sdk)
-- [Java SDK](https://github.com/modelcontextprotocol/java-sdk)
-- [C# SDK](https://github.com/modelcontextprotocol/csharp-sdk)
-- [Kotlin SDK](https://github.com/modelcontextprotocol/kotlin-sdk)
-- [PHP SDK](https://github.com/modelcontextprotocol/php-sdk)
-- [Ruby SDK](https://github.com/modelcontextprotocol/ruby-sdk)
-- [Swift SDK](https://github.com/modelcontextprotocol/swift-sdk)
+### ???? Modelos Hermes (NousResearch)
 
-**Servidores Populares:**
-- [MCP Servers Oficiais](https://github.com/modelcontextprotocol/servers) — Repositório oficial (GitHub, GitLab, PostgreSQL, SQLite, Puppeteer, Redis, Slack, Google Drive, Google Maps, Sentry, AWS KB, EverArt)
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Lista curada com centenas de MCPs
-- [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) — Busca web via Brave
-- [Slack MCP (Zencoder)](https://github.com/zencoderai/slack-mcp-server) — Integração com Slack
-- [Context7](https://github.com/upstash/context7) — Busca em documentações
-- [Grep by Vercel](https://grep.app) — Busca de código no GitHub
-- [Sentry MCP](https://mcp.sentry.dev) — Issues e erros do Sentry
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 11 | Hermes (NousResearch) | [https://github.com/NousResearch/Hermes](https://github.com/NousResearch/Hermes) | Modelo Hermes - alternativa open-source |
+| 12 | Hermes Website | [https://nousresearch.com](https://nousresearch.com) | Site oficial Nous Research |
+| 13 | Hermes HuggingFace | [https://huggingface.co/NousResearch](https://huggingface.co/NousResearch) | Modelos Hermes no HuggingFace |
+| 14 | Hermes Agent | [https://github.com/NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Framework de agente Hermes |
 
-### OpenCode Skills
-- [Documentação Oficial de Skills](https://opencode.ai/docs/skills/) — Como criar SKILL.md
-- [Exemplo: git-release skill](https://opencode.ai/docs/skills/#use-an-example) — Skill de release integrada
-- [Agents Built-in](https://opencode.ai/docs/agents/) — build, plan, explore, general
-- [Commands OpenCode](https://opencode.ai/docs/commands/) — Comandos customizados
-- [Custom Tools](https://opencode.ai/docs/custom-tools/) — Ferramentas personalizadas
-- [References](https://opencode.ai/docs/references/) — Referências a repositórios externos
-- [Rules (AGENTS.md)](https://opencode.ai/docs/rules/) — Regras de comportamento
-- [Policies](https://opencode.ai/docs/policies/) — Políticas de segurança
+### ???? Tokenização e Contagem
 
-### Tokenização
-- [tiktoken (OpenAI)](https://github.com/openai/tiktoken) — Tokenizador oficial (Python)
-- [tokenizers (HuggingFace)](https://github.com/huggingface/tokenizers) — Tokenizador rápido em Rust/Python
-- [Claude Token Counting](https://docs.anthropic.com/en/docs/build-with-claude/token-counting) — Docs Anthropic
-- [Online Tokenizer](https://tiktokenizer.vercel.app) — Contador online gratuito
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 15 | tiktoken (OpenAI) | [https://github.com/openai/tiktoken](https://github.com/openai/tiktoken) | Tokenizador oficial OpenAI (Python) |
+| 16 | tiktokenizer online | [https://tiktokenizer.vercel.app](https://tiktokenizer.vercel.app) | Contador de tokens online grátis |
+| 17 | tokenizers (HF) | [https://github.com/huggingface/tokenizers](https://github.com/huggingface/tokenizers) | Tokenizador rápido Rust/Python |
+| 18 | Claude Token Counting | [https://docs.anthropic.com/en/docs/build-with-claude/token-counting](https://docs.anthropic.com/en/docs/build-with-claude/token-counting) | Docs Anthropic sobre contagem |
+| 19 | OpenAI Tokenizer | [https://platform.openai.com/tokenizer](https://platform.openai.com/tokenizer) | Tokenizador oficial web |
+| 20 | Anthropic Tokenizer | [https://docs.anthropic.com/en/docs/build-with-claude/token-counting](https://docs.anthropic.com/en/docs/build-with-claude/token-counting) | Como contar tokens no Claude |
 
-### Providers & Ferramentas
-- [OpenRouter](https://openrouter.ai) — Roteamento entre modelos (rota `:free` e `:floor`)
-- [DeepSeek](https://deepseek.com) — Modelos econômicos (Flash, Pro)
-- [Ollama](https://ollama.com) — Modelos locais (custo zero)
-- [OpenAI](https://platform.openai.com/tokenizer) — Tokenizador oficial
-- [Anthropic](https://docs.anthropic.com/en/docs/about-claude/models) — Modelos Claude
+### ???? MCP — Infraestrutura de Ferramentas
 
-### Repositórios de Exemplo
-- [Modelos OpenCode no GitHub](https://github.com/topics/opencode) — Busca por `opencode`
-- [MCP no GitHub](https://github.com/topics/mcp) — Busca por `mcp`
-- [Awesome MCP](https://github.com/topics/awesome-mcp) — Listas curadas de MCP
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 21 | MCP Oficial | [https://github.com/modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) | Servidores oficiais do protocolo MCP |
+| 22 | Awesome MCP | [https://github.com/punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Lista curada com centenas de MCPs |
+| 23 | Brave Search MCP | [https://github.com/brave/brave-search-mcp-server](https://github.com/brave/brave-search-mcp-server) | Busca web via Brave |
+| 24 | Context7 MCP | [https://github.com/upstash/context7](https://github.com/upstash/context7) | Busca em documentações via MCP |
+| 25 | Grep Vercel MCP | [https://grep.app](https://grep.app) | Busca código no GitHub via MCP |
+| 26 | Sentry MCP | [https://mcp.sentry.dev](https://mcp.sentry.dev) | Issues do Sentry via MCP |
+| 27 | Slack MCP | [https://github.com/zencoderai/slack-mcp-server](https://github.com/zencoderai/slack-mcp-server) | Integração Slack via MCP |
+
+### ???? SDKs MCP (para criar suas próprias ferramentas)
+
+| # | SDK | Link |
+|---|---|---|
+| 28 | TypeScript SDK | [https://github.com/modelcontextprotocol/typescript-sdk](https://github.com/modelcontextprotocol/typescript-sdk) |
+| 29 | Python SDK | [https://github.com/modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) |
+| 30 | Go SDK | [https://github.com/modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) |
+| 31 | Rust SDK | [https://github.com/modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) |
+| 32 | Java SDK | [https://github.com/modelcontextprotocol/java-sdk](https://github.com/modelcontextprotocol/java-sdk) |
+| 33 | C# SDK | [https://github.com/modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) |
+
+### ???? Skills OpenCode
+
+| # | Recurso | Link | Descrição |
+|---|---|---|---|
+| 34 | Skills Docs | [https://opencode.ai/docs/skills/](https://opencode.ai/docs/skills/) | Como criar SKILL.md |
+| 35 | Agents Built-in | [https://opencode.ai/docs/agents/](https://opencode.ai/docs/agents/) | build, plan, explore, general |
+| 36 | Commands | [https://opencode.ai/docs/commands/](https://opencode.ai/docs/commands/) | Comandos customizados |
+| 37 | Custom Tools | [https://opencode.ai/docs/custom-tools/](https://opencode.ai/docs/custom-tools/) | Ferramentas personalizadas |
+| 38 | References | [https://opencode.ai/docs/references/](https://opencode.ai/docs/references/) | Referências externas |
+| 39 | Rules (AGENTS.md) | [https://opencode.ai/docs/rules/](https://opencode.ai/docs/rules/) | Regras de comportamento |
+| 40 | Policies | [https://opencode.ai/docs/policies/](https://opencode.ai/docs/policies/) | Políticas de segurança |
+
+### ???? Providers e Roteamento
+
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 41 | OpenRouter | [https://openrouter.ai](https://openrouter.ai) | Roteamento entre modelos (rota `:free`, `:floor`) |
+| 42 | DeepSeek | [https://deepseek.com](https://deepseek.com) | Modelos econômicos (Flash, Pro, V3, R1) |
+| 43 | Ollama | [https://ollama.com](https://ollama.com) | Modelos locais (custo zero) |
+| 44 | OpenRouter Models | [https://openrouter.ai/models](https://openrouter.ai/models) | Comparar preços de modelos |
+| 45 | Anthropic Models | [https://docs.anthropic.com/en/docs/about-claude/models](https://docs.anthropic.com/en/docs/about-claude/models) | Modelos Claude (Haiku barato) |
+| 46 | HuggingFace | [https://huggingface.co/models](https://huggingface.co/models) | Modelos open-source gratuitos |
+
+### ???? Calculadoras de Custo
+
+| # | Ferramenta | Link | Descrição |
+|---|---|---|---|
+| 47 | OpenRouter Cost Calc | [https://openrouter.ai/calc](https://openrouter.ai/calc) | Calculadora de custos de API |
+| 48 | Anthropic Pricing | [https://www.anthropic.com/pricing](https://www.anthropic.com/pricing) | Preços Claude por modelo |
+| 49 | OpenAI Pricing | [https://openai.com/api/pricing](https://openai.com/api/pricing) | Preços OpenAI por modelo |
+| 50 | DeepSeek Pricing | [https://api-docs.deepseek.com/quick_start/pricing](https://api-docs.deepseek.com/quick_start/pricing) | Preços DeepSeek |
+
+### ???? Tópicos no GitHub
+
+| # | Busca | Link |
+|---|---|---|
+| 51 | opencode | [https://github.com/topics/opencode](https://github.com/topics/opencode) |
+| 52 | mcp | [https://github.com/topics/mcp](https://github.com/topics/mcp) |
+| 53 | awesome-mcp | [https://github.com/topics/awesome-mcp](https://github.com/topics/awesome-mcp) |
+| 54 | llm-tokens | [https://github.com/topics/llm](https://github.com/topics/llm) |
 
 ## Estratégias Avançadas
 
