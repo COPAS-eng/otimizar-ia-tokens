@@ -1,5 +1,49 @@
 # Estratégias Avançadas
 
+## MCP (Model Context Protocol)
+
+MCP adiciona ferramentas externas ao opencode. Cada MCP consome contexto, então use com moderação.
+
+**Configuração básica:**
+```json
+{
+  "mcp": {
+    "meu-servidor": {
+      "type": "local",
+      "command": ["npx", "-y", "meu-mcp"],
+      "enabled": true
+    }
+  }
+}
+```
+
+**Dica de economia:** Desabilite MCPs por agente para não poluir o contexto de agentes que não precisam deles. Use `"tools": { "meu-mcp*": false }` global e ative só no agente desejado.
+
+## Skills
+
+Skills são instruções reutilizáveis carregadas sob demanda via `skill()` tool.
+Crie `.opencode/skills/minha-skill/SKILL.md` com frontmatter:
+
+```markdown
+---
+name: minha-skill
+description: O que faz e quando usar
+---
+Conteúdo da skill...
+```
+
+Skills só consomem tokens quando carregadas — vantagem sobre instructions.md que é sempre carregado.
+
+## Plugins
+
+Plugins extendem o opencode com hooks (antes/depois de ferramentas, transformação de mensagens, etc).
+
+```json
+"plugin": ["opencode-foo@1.2.3"]
+```
+
+Use plugins com moderação — cada hook adiciona overhead.
+
 ## Prompt Caching
 
 Conteúdo estático (system prompts, configs) armazenado em cache.

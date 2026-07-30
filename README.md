@@ -135,24 +135,59 @@ Regras:
 - [OpenCode Oficial](https://github.com/anomalyco/opencode) — Repositório principal
 - [Documentação OpenCode](https://opencode.ai/docs) — Docs oficiais
 - [Config Schema](https://opencode.ai/config.json) — Schema de configuração
+- [OpenCode Discord](https://opencode.ai/discord) — Comunidade
+- [OpenCode Plugins](https://opencode.ai/docs/plugins/) — SDK de plugins
 
-### MCP (Model Context Protocol)
-- [MCP Servers Oficiais](https://github.com/modelcontextprotocol/servers) — Servidores MCP oficiais
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Lista curada de MCPs
-- [Sentry MCP](https://mcp.sentry.dev) — MCP do Sentry
-- [Context7](https://github.com/upstash/context7) — Busca em docs via MCP
-- [Grep by Vercel](https://grep.app) — Busca de código via MCP
+### MCP — Servidores (13)
 
-### Skills
-- [OpenCode Skills (docs)](https://opencode.ai/docs/skills/) — Como criar skills
+**SDKs Oficiais (para criar seus próprios MCPs):**
+- [TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)
+- [Python SDK](https://github.com/modelcontextprotocol/python-sdk)
+- [Go SDK](https://github.com/modelcontextprotocol/go-sdk)
+- [Rust SDK](https://github.com/modelcontextprotocol/rust-sdk)
+- [Java SDK](https://github.com/modelcontextprotocol/java-sdk)
+- [C# SDK](https://github.com/modelcontextprotocol/csharp-sdk)
+- [Kotlin SDK](https://github.com/modelcontextprotocol/kotlin-sdk)
+- [PHP SDK](https://github.com/modelcontextprotocol/php-sdk)
+- [Ruby SDK](https://github.com/modelcontextprotocol/ruby-sdk)
+- [Swift SDK](https://github.com/modelcontextprotocol/swift-sdk)
 
-### Providers
-- [OpenRouter](https://openrouter.ai) — Roteamento entre modelos
-- [DeepSeek](https://deepseek.com) — Modelos econômicos
+**Servidores Populares:**
+- [MCP Servers Oficiais](https://github.com/modelcontextprotocol/servers) — Repositório oficial (GitHub, GitLab, PostgreSQL, SQLite, Puppeteer, Redis, Slack, Google Drive, Google Maps, Sentry, AWS KB, EverArt)
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) — Lista curada com centenas de MCPs
+- [Brave Search MCP](https://github.com/brave/brave-search-mcp-server) — Busca web via Brave
+- [Slack MCP (Zencoder)](https://github.com/zencoderai/slack-mcp-server) — Integração com Slack
+- [Context7](https://github.com/upstash/context7) — Busca em documentações
+- [Grep by Vercel](https://grep.app) — Busca de código no GitHub
+- [Sentry MCP](https://mcp.sentry.dev) — Issues e erros do Sentry
 
-### Ferramentas de Tokenização
-- [tiktoken](https://github.com/openai/tiktoken) — Tokenizador da OpenAI (Python)
-- [Tokenizador Claude](https://docs.anthropic.com/en/docs/build-with-claude/token-counting) — Documentação Claude
+### OpenCode Skills
+- [Documentação Oficial de Skills](https://opencode.ai/docs/skills/) — Como criar SKILL.md
+- [Exemplo: git-release skill](https://opencode.ai/docs/skills/#use-an-example) — Skill de release integrada
+- [Agents Built-in](https://opencode.ai/docs/agents/) — build, plan, explore, general
+- [Commands OpenCode](https://opencode.ai/docs/commands/) — Comandos customizados
+- [Custom Tools](https://opencode.ai/docs/custom-tools/) — Ferramentas personalizadas
+- [References](https://opencode.ai/docs/references/) — Referências a repositórios externos
+- [Rules (AGENTS.md)](https://opencode.ai/docs/rules/) — Regras de comportamento
+- [Policies](https://opencode.ai/docs/policies/) — Políticas de segurança
+
+### Tokenização
+- [tiktoken (OpenAI)](https://github.com/openai/tiktoken) — Tokenizador oficial (Python)
+- [tokenizers (HuggingFace)](https://github.com/huggingface/tokenizers) — Tokenizador rápido em Rust/Python
+- [Claude Token Counting](https://docs.anthropic.com/en/docs/build-with-claude/token-counting) — Docs Anthropic
+- [Online Tokenizer](https://tiktokenizer.vercel.app) — Contador online gratuito
+
+### Providers & Ferramentas
+- [OpenRouter](https://openrouter.ai) — Roteamento entre modelos (rota `:free` e `:floor`)
+- [DeepSeek](https://deepseek.com) — Modelos econômicos (Flash, Pro)
+- [Ollama](https://ollama.com) — Modelos locais (custo zero)
+- [OpenAI](https://platform.openai.com/tokenizer) — Tokenizador oficial
+- [Anthropic](https://docs.anthropic.com/en/docs/about-claude/models) — Modelos Claude
+
+### Repositórios de Exemplo
+- [Modelos OpenCode no GitHub](https://github.com/topics/opencode) — Busca por `opencode`
+- [MCP no GitHub](https://github.com/topics/mcp) — Busca por `mcp`
+- [Awesome MCP](https://github.com/topics/awesome-mcp) — Listas curadas de MCP
 
 ## Estratégias Avançadas
 
